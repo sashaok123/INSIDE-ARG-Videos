@@ -14,6 +14,8 @@ Film af fraklippede og skjulte scener fra INSIDE af Playdead. De vises på sider
 
 Hver scene har sin egen mappe med én film. `poster.webp` er dens billede.
 
+`pictures/large` rummer de store billeder, som kortet åbner.
+
 <table>
 <tr>
 <td width="360" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Videos/bunker/bunker.mp4"><img src="bunker/poster.webp" width="340" alt="Bunkeren under majsmarken"></a></td>

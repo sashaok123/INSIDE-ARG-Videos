@@ -14,6 +14,8 @@
 
 У каждой сцены своя папка и одно видео. `poster.webp` это его обложка.
 
+В `pictures/large` лежат картинки в полном размере, которые открывает карта.
+
 <table>
 <tr>
 <td width="360" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Videos/bunker/bunker.mp4"><img src="bunker/poster.webp" width="340" alt="Бункер под кукурузным полем"></a></td>

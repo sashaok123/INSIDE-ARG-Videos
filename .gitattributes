@@ -1,2 +1,3 @@
 *.mp4 -text -diff
 *.webp -text -diff
+*.avif -text -diff

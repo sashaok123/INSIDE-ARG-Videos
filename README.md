@@ -14,6 +14,8 @@ Films of cut and hidden scenes of INSIDE by Playdead. They play on the pages of 
 
 Each scene has a folder of its own with one film. `poster.webp` is its picture.
 
+`pictures/large` holds the full-size pictures that the map opens.
+
 <table>
 <tr>
 <td width="360" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Videos/bunker/bunker.mp4"><img src="bunker/poster.webp" width="340" alt="The bunker under the cornfield"></a></td>
